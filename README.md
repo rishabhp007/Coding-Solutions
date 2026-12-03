@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/rishabhp007/Coding-Solutions/tree/master/0067-add-binary) |
+| [0070-climbing-stairs](https://github.com/rishabhp007/Coding-Solutions/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/rishabhp007/Coding-Solutions/tree/master/0189-rotate-array) |
 ## Bit Manipulation
 |  |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/rishabhp007/Coding-Solutions/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rishabhp007/Coding-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Pigeonhole Principle
 |  |
@@ -122,4 +124,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/rishabhp007/Coding-Solutions/tree/master/0191-number-of-1-bits) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/rishabhp007/Coding-Solutions/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
